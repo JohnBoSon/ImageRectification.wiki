@@ -1,6 +1,10 @@
 Welcome to the ImageRectification wiki!
 
-Patent the Method is based on:
+We tried to recreate the image rectification method from a patent using python.
+
+This code does do Image Rectification but does not automatically choose the best quadrangle as described in the patent. 
+
+Patent based on:
 https://patentimages.storage.googleapis.com/88/98/09/d1b476922b1a1d/US8503813.pdf
 
 Sources:
